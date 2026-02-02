@@ -1,0 +1,13 @@
+# Cloudflare Pages configuration
+# See: https://developers.cloudflare.com/pages/framework-guides/nextjs/
+
+name = "test-333-001"
+compatibility_date = "2024-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+# This tells wrangler where the Pages build output is
+pages_build_output_dir = ".vercel/output/static"
+
+# Environment variables should be set in Cloudflare Dashboard:
+# Settings > Environment variables > Add variable
+# Required: OPENAI_API_KEY
